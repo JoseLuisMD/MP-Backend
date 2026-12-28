@@ -15,21 +15,9 @@
     "estado": "publicada",
     "fecha": "2026-11-15T11:15:29.888Z"
   },
-  "31a86c808eb0": {
-    "estado": "publicada",
-    "fecha": "2026-11-19T08:38:03.058Z"
-  },
-  "0d51b85757f5": {
-    "estado": "publicada",
-    "fecha": "2026-11-22T11:28:46.633Z"
-  },
   "9d62c466c7d2": {
     "estado": "publicada",
     "fecha": "2026-11-24T10:25:35.928Z"
-  },
-  "c7c8ffdc65b3": {
-    "estado": "publicada",
-    "fecha": "2026-11-24T20:57:00.261Z"
   },
   "8e864de73626": {
     "estado": "publicada",
@@ -70,5 +58,9 @@
   "440dff41bbb9": {
     "estado": "publicada",
     "fecha": "2026-12-16T08:22:11.808Z"
+  },
+  "9963b779f3c3": {
+    "estado": "publicada",
+    "fecha": "2026-12-28T12:48:00.433Z"
   }
 }
