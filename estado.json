@@ -27,10 +27,6 @@
     "estado": "publicada",
     "fecha": "2026-11-26T16:50:24.987Z"
   },
-  "c2eb80b3c634": {
-    "estado": "publicada",
-    "fecha": "2026-11-28T11:46:40.579Z"
-  },
   "eb901a4fd513": {
     "estado": "publicada",
     "fecha": "2026-11-28T13:33:27.806Z"
@@ -66,5 +62,9 @@
   "ddcec061da5c": {
     "estado": "publicada",
     "fecha": "2026-12-31T12:44:11.057Z"
+  },
+  "438fd272f559": {
+    "estado": "publicada",
+    "fecha": "2027-01-01T09:20:46.975Z"
   }
 }
